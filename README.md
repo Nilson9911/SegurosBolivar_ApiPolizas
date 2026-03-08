@@ -27,6 +27,7 @@ https://github.com/Nilson9911/SegurosBolivar_ApiPolizas.git
 3. Ejecutar la aplicación
 
 4. La API estará disponible en: `http://localhost:8080`
+5. La colección Postman puede importarse desde el siguiente enlace: https://www.postman.com/ngp-051721/segurosbolivar-prueba/collection/31188339-4fba9b89-c169-4f38-a3c2-8dc0730b138d/?action=share&creator=31188339
 
 ## Endpoints Disponibles
 
@@ -109,3 +110,4 @@ Implementación básica con API Key en header:
 ## Notas Técnicas
 
 - Base de datos en memoria (H2): los datos se pierden al reiniciar
+
